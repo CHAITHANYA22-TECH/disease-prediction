@@ -1,0 +1,7 @@
+state,district,week,year,disease_cases,rainfall,temp
+Karnataka,Bengaluru,12,2024,320,45,29
+Karnataka,Bengaluru,13,2024,410,60,28
+Tamil Nadu,Chennai,12,2024,280,30,31
+Tamil Nadu,Chennai,13,2024,390,55,30
+Maharashtra,Pune,12,2024,260,20,27
+Maharashtra,Pune,13,2024,370,40,26
